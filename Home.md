@@ -11,3 +11,7 @@ Asciidoc Syntax
 Python Stuff:
 
 [https://stackoverflow.com/questions/4829043/how-to-remove-read-only-attrib-directory-with-python-in-windows](https://stackoverflow.com/questions/4829043/how-to-remove-read-only-attrib-directory-with-python-in-windows)
+
+Pandoc:
+
+[https://pandoc.org/demos.html](https://pandoc.org/demos.html)
