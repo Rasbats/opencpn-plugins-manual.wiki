@@ -19,3 +19,7 @@ Pandoc:
 Bash:
 
 [https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command](https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command)
+
+Antora:
+
+[https://docs.antora.org/antora/2.2/asciidoc/insert-image/](https://docs.antora.org/antora/2.2/asciidoc/insert-image/)
