@@ -1,5 +1,8 @@
 Just to save some useful stuff:
 
+Stop ci building when addin manuals:
+ [skip ci] [skip appveyor] at top of commit.
+
 Including images in PDF made using asciidoctor-pdf:
 
 [https://github.com/asciidoctor/asciidoctor-pdf/issues/93](https://github.com/asciidoctor/asciidoctor-pdf/issues/93)
