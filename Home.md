@@ -18,6 +18,10 @@ Pandoc:
 
 [https://pandoc.org/demos.html](https://pandoc.org/demos.html)
 
+Convert all files in a folder -
+
+[https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac](https://stackoverflow.com/questions/26126362/converting-all-files-in-a-folder-to-md-using-pandoc-on-mac)
+
 Bash:
 
 [https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command](https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command)
