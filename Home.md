@@ -4,6 +4,8 @@ Including images in PDF made using asciidoctor-pdf:
 
 [https://github.com/asciidoctor/asciidoctor-pdf/issues/93](https://github.com/asciidoctor/asciidoctor-pdf/issues/93)
 
+[https://stackoverflow.com/questions/64459420/no-images-in-generated-pdf-document-from-asciidoc-to-pdf](https://stackoverflow.com/questions/64459420/no-images-in-generated-pdf-document-from-asciidoc-to-pdf)
+
 Asciidoc Syntax
 
 [https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/#ex-ul-max](https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/#ex-ul-max)
