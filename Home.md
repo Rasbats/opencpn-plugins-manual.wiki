@@ -7,3 +7,7 @@ Including images in PDF made using asciidoctor-pdf:
 Asciidoc Syntax
 
 [https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/#ex-ul-max](https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/#ex-ul-max)
+
+Python Stuff:
+
+[https://stackoverflow.com/questions/4829043/how-to-remove-read-only-attrib-directory-with-python-in-windows](https://stackoverflow.com/questions/4829043/how-to-remove-read-only-attrib-directory-with-python-in-windows)
