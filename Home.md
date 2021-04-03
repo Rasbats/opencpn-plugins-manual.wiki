@@ -15,3 +15,7 @@ Python Stuff:
 Pandoc:
 
 [https://pandoc.org/demos.html](https://pandoc.org/demos.html)
+
+Bash:
+
+[https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command](https://stackoverflow.com/questions/525592/find-and-replace-inside-a-text-file-from-a-bash-command)
