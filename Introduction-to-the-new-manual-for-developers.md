@@ -12,7 +12,7 @@ We are starting to document the tools needed but time is limited.
 
 **Reading the adoc files**
 
-Firefox and Chrome have an extension for reading the format: asciidoc. Called Asciidoctor.js Live Preview:
+Firefox and Chrome have an extension for reading the asciidoc format. Called Asciidoctor.js Live Preview:
 
 [https://github.com/asciidoctor/asciidoctor-chrome-extension/](https://github.com/asciidoctor/asciidoctor-chrome-extension/)
 
