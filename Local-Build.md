@@ -5,8 +5,11 @@ This page shows how to set up the build:
 It involves creating an empty git repository in the folder where you are using playbook.yml.
 
 git init .
+
 touch .gitignore
+
 git add .gitignore
+
 git commit -m 'initialize repository
 
 After this you need a structure like the following:
