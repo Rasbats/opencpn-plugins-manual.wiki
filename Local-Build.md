@@ -1,0 +1,11 @@
+This page shows how to set up the build:
+
+[https://gitlab.com/antora/antora/-/issues/284](https://gitlab.com/antora/antora/-/issues/284)
+
+It involves creating an empty git repository in the folder where you are using playbook.yml.
+
+`git init .
+touch .gitignore
+git add .gitignore
+git commit -m 'initialize repository'
+`
