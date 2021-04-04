@@ -13,7 +13,7 @@ git commit -m 'initialize repository
 
 After this you need a structure like the following:
 
-![structure](https://raw.githubusercontent.com/wiki/Rasbats/opencpn-plugins-manual/wiki/images/local.build.structure.png)
+![structure](https://raw.githubusercontent.com/wiki/Rasbats/opencpn-plugins-manual/images/local.build.structure.png)
 
 The plugin folder has the same structure and files as the initial one sent to the developer by PR. 
 
