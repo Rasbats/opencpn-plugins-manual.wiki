@@ -12,3 +12,6 @@ git add .gitignore
 
 git commit -m 'initialize repository'
 `
+After this you need a structure like the following:
+
+
