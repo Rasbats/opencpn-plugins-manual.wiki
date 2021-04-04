@@ -43,11 +43,11 @@ The watchdog folder is exactly as first sent via PR. 'antora.yml' does not need 
 Get ui-bundle.zip from:
 [https://github.com/leamas/ocpn-manuals/](https://github.com/leamas/ocpn-manuals/) or the link below.
 
-ui-bundle.zip
+![ui-bundle.zip](https://raw.githubusercontent.com/wiki/Rasbats/opencpn-plugins-manual/images/ui-bundle.zip)
 
 playbook.yml has the following text:
 
-playbook.yml
+![playbook.yml](https://raw.githubusercontent.com/wiki/Rasbats/opencpn-plugins-manual/images/playbook.yml)
 
 CD to the manual folder, if not already there, and use:
 antora --fetch playbook.yml --stacktrace
