@@ -14,6 +14,6 @@ git commit -m 'initialize repository
 
 After this you need a structure like the following:
 
-![structure](https://github.com/Rasbats/opencpn-plugins-manual/wiki/local.build.structure.png)
+![structure](https://raw.githubusercontent.com/wiki/Rasbats/opencpn-plugins-manual/local.build.structure.png)
 
-The watchdog folder has the same structure and files as the initial one.
+The watchdog folder has the same structure and files as the initial one. antora.yml does not need editing.
