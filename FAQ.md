@@ -5,5 +5,6 @@ This will not appear in the page but controls the location of the images.
 
 * **Where is the latest build of the OpenCPN Plugins Manual**
 
-Updated plugins manual here:
+Latest build is here:
+
 https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html
