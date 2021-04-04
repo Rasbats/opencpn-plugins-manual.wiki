@@ -4,7 +4,7 @@ A demo version is available here:
 
 [https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html](https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html)
 
-A PR (if accepted) would add the plugin manual to your repository.
+A PR (if accepted) would add the individual manual for your plugin to your repository.
 
 Your work on the OpenCPN manual in the DokuWiki has been converted to asciidoc. Having the manual in your own repo means that any changes will appear in the OpenCPN plugins manual after it has been rebuilt. There is a link between the build process (Antora) and the Github repository.
 
