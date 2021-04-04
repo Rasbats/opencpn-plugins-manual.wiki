@@ -19,10 +19,11 @@ The plugin folder has the same structure and files as the initial one sent to th
 
 It may be better to pull out the manual from the repo for working somewhere other than in your repo.
 
-No full github repository is needed. CD to the manual folder. Make an empty repo in that folder as shown above.
+No full github repository is needed. CD to the manual folder. Make an empty repository in that folder as shown above.
 
 Here is the structure as it applies to Watchdog.
 
+~~~
 ├── manual
 | └── .git
 | └── playbook.yml (or bldloc.yml or whatever)
@@ -35,6 +36,7 @@ Here is the structure as it applies to Watchdog.
 |||||||| ├── images
 |||||||| └── pages
 |||||||||| └── watchdog.adoc
+~~~
 
 The watchdog folder is exactly as first sent via PR. 'antora.yml' does not need editing.
 
