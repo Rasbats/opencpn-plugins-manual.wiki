@@ -12,6 +12,9 @@ git add .gitignore
 
 git commit -m 'initialize repository'
 `
+
 After this you need a structure like the following:
 
+![structure](https://github.com/Rasbats/opencpn-plugins-manual/wiki/local.build.structure.png)
 
+The watchdog folder has the same structure and files as the initial one.
