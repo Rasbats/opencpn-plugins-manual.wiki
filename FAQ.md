@@ -8,3 +8,14 @@ This will not appear in the page but controls the location of the images.
 Latest build is here:
 
 https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html
+
+* **How can the manual be edited**
+
+1. Top right of your pages you will see 'Edit this page'. Using this allows edits of the manual on Github. On the next build of your plugin the edits will be seen in the manual (after the main manual is updated).
+2. Using the manual pages in your plugin repository.
+
+
+
+BTW if you need HTML for a help button you will find it at:
+https://github.com/Rasbats/opencpn-plugins-manual/tree/main/docs/radar/0.1
+This could be placed in a folder in your data directory and referenced by the plugin.
