@@ -1,6 +1,34 @@
 A small team is working on updating the OpenCPN manual. I am working on the Plugins manual. 
 
-A demo version is available here:
+ a link to the demo for what we have so far:
+
+[https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html](https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html)
+
+Your work for the DokuWiki can be seen in the utility category.
+
+The output seen by the user is still HTML but is produced from asciidoc files. The git for the manual is here:
+
+[https://github.com/Rasbats/opencpn-plugins-manual](https://github.com/Rasbats/opencpn-plugins-manual)
+
+You can see the module for TwoCan here:
+
+[https://github.com/Rasbats/opencpn-plugins-manual/tree/main/manual/modules/twocan](https://github.com/Rasbats/opencpn-plugins-manual/tree/main/manual/modules/twocan)
+
+"are there tools that "automagically" converts markdown markup language (eg. the README.md file in the github repo) to asciidocs ?"
+
+
+Yes I have made an amateur python script for this.
+
+
+The PR is to move this module to a manual folder in your repo (master branch), along with an antora.yml file to allow the collection of the data. When accepted the module in the opencpn plugins manual repo is deleted. Future source for the manual is your repo. The data is collected everytime a build is made or requested.
+
+
+The asciidoc files are easily edited with a text editor or something like VS Code. When edited they can be viewed with Firefox with the asciidoc extension.
+
+
+We hope to move the git under the "github.com/opencpn/"  umbrella. Rasbats is only a temporary test basis.
+
+
 
 [https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html](https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html)
 
