@@ -1,5 +1,7 @@
 * **How can errors in the manual be reported**
+
 Please use the issues link in the main repository.
+https://github.com/Rasbats/opencpn-plugins-manual/issues
 
 * **What is the best way of making images show when using Firefox to open an .adoc file**
 
