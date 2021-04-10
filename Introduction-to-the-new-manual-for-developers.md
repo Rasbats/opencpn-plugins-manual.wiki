@@ -8,9 +8,6 @@ The output seen by the user is still HTML but is produced from asciidoc files. T
 
 [https://github.com/Rasbats/opencpn-plugins-manual](https://github.com/Rasbats/opencpn-plugins-manual)
 
-"are there tools that "automagically" converts markdown markup language (eg. the README.md file in the github repo) to asciidocs ?"
-Yes I have made an amateur python script for this.
-
 A PR will be made to move this module to a manual folder in your repo (master branch), along with an antora.yml file to allow the collection of the data. When accepted the module in the opencpn plugins manual repo is deleted. Future source for the manual is your repo. The data is collected everytime a build is made or requested after a plugin manual edit.
 
 The asciidoc files are easily edited with a text editor or something like VS Code. When edited they can be viewed with Firefox with the asciidoc extension.
