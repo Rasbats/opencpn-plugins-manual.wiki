@@ -1,6 +1,6 @@
 A small team is working on updating the OpenCPN manual. I am working on the Plugins manual. 
 
-A link to the demo for what we have so faris here:
+A link to the demo for what we have so far is here:
 
 [https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html](https://rasbats.github.io/opencpn-plugins-manual/opencpn-plugins-manual/0.1/index.html)
 
