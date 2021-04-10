@@ -1,6 +1,6 @@
 * **How can errors in the manual be reported**
 
-Please use the issues link in the main repository.
+Please use the issues link in the main repository:
 
 https://github.com/Rasbats/opencpn-plugins-manual/issues
 
